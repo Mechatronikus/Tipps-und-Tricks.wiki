@@ -2,4 +2,4 @@
 * [7+ Taskbar Tweaker](https://tweaker.rammichael.com/)
 * [Ear Trumpet](https://github.com/File-New-Project/EarTrumpet)
 * [SQLite Browser](http://sqlitebrowser.org/about/)
-*
+* [Multi tabbed Putty](http://ttyplus.com/)
