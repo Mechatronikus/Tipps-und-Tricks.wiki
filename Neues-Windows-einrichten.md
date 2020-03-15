@@ -24,6 +24,8 @@ Essentials:
 * [Steam](https://store.steampowered.com/about/)
 * [Spotify](https://www.spotify.com/de/download/windows/)
 
+Quicklaunch Bar: `%USERPROFILE%\AppData\Roaming\Microsoft\Internet Explorer\Quick Launch`
+
 Kontext Menü anpassen:
 1. Key `Computer\HKEY_LOCAL_MACHINE\SOFTWARE\Classes\IrfanView.jpg\shell\[Name]` anlegen.
 2. Darin String `icon` mit Wert `"C:\\Program Files\\....exe"` anlegen.
