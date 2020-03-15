@@ -23,6 +23,7 @@ Essentials:
 * [Tortoise SVN](https://tortoisesvn.net/downloads.de.html)
 * [Steam](https://store.steampowered.com/about/)
 * [Spotify](https://www.spotify.com/de/download/windows/)
+* [Scanner](http://www.steffengerlach.de/freeware/)
 
 Quicklaunch Bar: `%USERPROFILE%\AppData\Roaming\Microsoft\Internet Explorer\Quick Launch`
 
