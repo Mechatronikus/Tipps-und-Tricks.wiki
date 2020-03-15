@@ -21,6 +21,7 @@ Essentials:
 * [WinSCP](https://winscp.net/eng/download.php)
 * [Tortoise SVN](https://tortoisesvn.net/downloads.de.html)
 * [Steam](https://store.steampowered.com/about/)
+* [Spotify](https://www.spotify.com/de/download/windows/)
 
 Kontext Menü anpassen:
 1. Key `Computer\HKEY_LOCAL_MACHINE\SOFTWARE\Classes\IrfanView.jpg\shell\[Name]` anlegen.
