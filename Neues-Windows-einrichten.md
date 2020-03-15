@@ -5,6 +5,14 @@ Treiber:
 Essentials:
 * [7-Zip](https://www.7-zip.org/)
 * [Notepad++](https://notepad-plus-plus.org/downloads/)
+* [Firefox](https://www.mozilla.org/de/firefox/new/)
+* [VLC](https://www.videolan.org/vlc/)
+* [HiDrive](https://my.hidrive.com/#login)
+* [Bvckup2](https://bvckup2.com/)
+* [Adobe Reader](https://get.adobe.com/de/reader/)
+* [IrfanView](https://www.irfanview.com/64bit.htm)
+* [f.lux](https://justgetflux.com/)
+* [Libre Office](https://de.libreoffice.org/download/download/)
 
 Kontext Menü anpassen:
 1. Key `Computer\HKEY_LOCAL_MACHINE\SOFTWARE\Classes\IrfanView.jpg\shell\Mit Photoshop öffnen` anlegen.
