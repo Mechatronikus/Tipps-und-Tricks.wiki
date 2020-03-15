@@ -4,6 +4,10 @@ Treiber:
 * [Wacom PTK-640](https://www.wacom.com/de-de/support/product-support/drivers)
 * [Scarlett 2i2 2nd Gen](https://customer.focusrite.com/en/support/downloads?brand=Focusrite&product_by_type=551&download_type=all)
 
+Scripts:
+* [Win10-Initial-Setup-Script](https://github.com/Disassembler0/Win10-Initial-Setup-Script)
+* [Windows 10 Debloater](https://github.com/Sycnex/Windows10Debloater)
+
 Essentials:
 * [7-Zip](https://www.7-zip.org/)
 * [Notepad++](https://notepad-plus-plus.org/downloads/)
