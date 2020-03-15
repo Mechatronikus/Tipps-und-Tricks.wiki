@@ -13,7 +13,7 @@ Essentials:
 * [Adobe Reader](https://get.adobe.com/de/reader/)
 * [IrfanView](https://www.irfanview.com/64bit.htm)
 * [f.lux](https://justgetflux.com/)
-* [Libre Office](https://de.libreoffice.org/download/download/)
+* [Free Office](https://www.freeoffice.com/en/download/applications)
 * [Little Big Mouse](https://github.com/mgth/LittleBigMouse)
 * [MediaInfo](https://mediaarea.net/de/MediaInfo)
 * [Media Info Lite](http://www.codecguide.com/download_other.htm)
