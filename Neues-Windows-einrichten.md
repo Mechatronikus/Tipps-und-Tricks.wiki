@@ -1,11 +1,11 @@
 Treiber:
 * [Mainboard Asus Z97 Pro-Gamer](https://www.asus.com/de/Motherboards/Z97PRO_GAMER/HelpDesk_Download/)
 * [Grafikkarte Zotac GTX1080](https://www.nvidia.de/Download/index.aspx?lang=de)
+* [Wacom PTK-640](https://www.wacom.com/de-de/support/product-support/drivers)
 
 Essentials:
 * [7-Zip](https://www.7-zip.org/)
 * [Notepad++](https://notepad-plus-plus.org/downloads/)
-* [Firefox](https://www.mozilla.org/de/firefox/new/)
 * [VLC](https://www.videolan.org/vlc/)
 * [HiDrive](https://my.hidrive.com/#login)
 * [Bvckup2](https://bvckup2.com/)
@@ -13,6 +13,14 @@ Essentials:
 * [IrfanView](https://www.irfanview.com/64bit.htm)
 * [f.lux](https://justgetflux.com/)
 * [Libre Office](https://de.libreoffice.org/download/download/)
+* [Little Big Mouse](https://github.com/mgth/LittleBigMouse)
+* [MediaInfo](https://mediaarea.net/de/MediaInfo)
+* [Media Info Lite](http://www.codecguide.com/download_other.htm)
+* [Python](https://www.python.org/downloads/)
+* [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
+* [WinSCP](https://winscp.net/eng/download.php)
+* [Tortoise SVN](https://tortoisesvn.net/downloads.de.html)
+* [Steam](https://store.steampowered.com/about/)
 
 Kontext Menü anpassen:
 1. Key `Computer\HKEY_LOCAL_MACHINE\SOFTWARE\Classes\IrfanView.jpg\shell\Mit Photoshop öffnen` anlegen.
