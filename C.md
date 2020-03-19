@@ -1,5 +1,6 @@
 * [Bitfields](https://www.pagetable.com/?p=250)
-`typedef union
+`
+typedef union
 	{
 		Byte	byte_access[2];			/* provides byte-access */
 		UInt16	word_access;			/* provides word-access */
@@ -20,4 +21,5 @@
 		Byte	field11		:1;		/* 11 */
 		Byte	reserved0	:5;
 		};
-	} flags;`
+	} flags;
+`
