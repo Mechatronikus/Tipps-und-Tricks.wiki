@@ -1,5 +1,5 @@
 * [Bitfields](https://www.pagetable.com/?p=250)
-```
+```C
 typedef union
 	{
 		Byte	byte_access[2];			/* provides byte-access */
