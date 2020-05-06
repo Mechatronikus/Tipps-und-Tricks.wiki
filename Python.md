@@ -12,3 +12,5 @@ def print_hex(liste):
         out += "{:02X} ".format(item)
     print(out)
 ```
+
+https://docs.python.org/3/howto/logging-cookbook.html
