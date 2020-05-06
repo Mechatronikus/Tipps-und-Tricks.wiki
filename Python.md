@@ -8,7 +8,7 @@ Liste mit Integern als Hex-Zahlen ausgeben:
 ```Python
 def print_hex(liste):
     out = ""
-    for index, item in enumerate(liste):
+    for item in liste:
         out += "{:02X} ".format(item)
     print(out)
 ```
