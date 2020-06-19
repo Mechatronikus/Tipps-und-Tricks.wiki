@@ -41,3 +41,5 @@ pStringList = stringListA;
 char buffer[64];
 strcpy_P(buffer, (char*)pgm_read_word(&(stringList[i])));
 ```
+
+* [constant pointer vs pointer on a constant value](https://stackoverflow.com/a/23755549)
