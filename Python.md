@@ -13,6 +13,6 @@ def print_hex(liste):
     print(out)
 ```
 
-https://docs.python.org/3/howto/logging-cookbook.html
+[Logging](https://docs.python.org/3/howto/logging-cookbook.html)
 
-https://entwickler.de/online/python/switch-case-statement-python-tutorial-579894245.html
+[Switch-Case in Python](https://entwickler.de/online/python/switch-case-statement-python-tutorial-579894245.html)
