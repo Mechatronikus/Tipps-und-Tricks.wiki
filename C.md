@@ -23,3 +23,21 @@ typedef union
     };
   } flags;
 ```
+
+* [Arduino String List in PROGMEM](https://forum.arduino.cc/index.php?topic=457270.msg3142468#msg3142468)
+```C
+// Strings
+const char string1[] PROGMEM =  "Text String 1";
+const char string2[] PROGMEM =  "Text String 2 abc";
+
+// Liste mit diesen Strings
+const char* const stringListA[] PROGMEM = {string1, string2};
+
+// Pointer auf diese Liste
+char ** pStringList;
+pStringList = stringListA;
+
+// Strings aus dem Progmem lesen und in Buffer kopieren
+char buffer[64];
+strcpy_P(buffer, (char*)pgm_read_word(&(stringList[i])));
+```
