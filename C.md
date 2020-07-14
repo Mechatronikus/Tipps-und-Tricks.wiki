@@ -51,3 +51,5 @@ So with `char *const a;` you have `a`, which is a `const` pointer (`*`) to a `ch
 Conversely with `const char* b`; you have `b`, which is a pointer (`*`) to a `char` which is `const`. You can make `b` point at any char you like, but you cannot change the value of that char using `*b = ...;`.
 
 You can also of course have both flavours of const-ness at one time: `const char *const c;`.
+
+[C gibberish ↔ English](https://cdecl.org/)
