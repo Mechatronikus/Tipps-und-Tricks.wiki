@@ -3,3 +3,4 @@
 * [Ear Trumpet](https://github.com/File-New-Project/EarTrumpet)
 * [SQLite Browser](http://sqlitebrowser.org/about/)
 * [Multi tabbed Putty](http://ttyplus.com/)
+* [Copy Path in context menu](https://www.tenforums.com/tutorials/73649-copy-path-add-context-menu-windows-10-a.html)
