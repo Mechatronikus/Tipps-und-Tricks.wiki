@@ -52,4 +52,4 @@ strcpy_P(buffer, (char*)pgm_read_word(&(stringList[i])));
 
   You can also of course have both flavours of const-ness at one time: `const char *const c;`.
 
-[C gibberish ↔ English](https://cdecl.org/)
+* [C gibberish ↔ English](https://cdecl.org/)
