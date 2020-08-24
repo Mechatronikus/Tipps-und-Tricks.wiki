@@ -44,12 +44,12 @@ strcpy_P(buffer, (char*)pgm_read_word(&(stringList[i])));
 
 * [constant pointer vs pointer on a constant value](https://stackoverflow.com/a/23755549)
 
-To parse complicated types, you start at the variable, go left, and spiral outwards. If there aren't any arrays or functions to worry about (because these sit to the right of the variable name) this becomes a case of reading from right-to-left.
+  To parse complicated types, you start at the variable, go left, and spiral outwards. If there aren't any arrays or functions to worry about (because these sit to the right of the variable name) this becomes a case of reading from right-to-left.
 
-So with `char *const a;` you have `a`, which is a `const` pointer (`*`) to a `char`. In other words you can change the char which `a` is pointing at, but you can't make `a` point at anything different.
+  So with `char *const a;` you have `a`, which is a `const` pointer (`*`) to a `char`. In other words you can change the char which `a` is pointing at, but you can't make `a` point at anything different.
 
-Conversely with `const char* b`; you have `b`, which is a pointer (`*`) to a `char` which is `const`. You can make `b` point at any char you like, but you cannot change the value of that char using `*b = ...;`.
+  Conversely with `const char* b`; you have `b`, which is a pointer (`*`) to a `char` which is `const`. You can make `b` point at any char you like, but you cannot change the value of that char using `*b = ...;`.
 
-You can also of course have both flavours of const-ness at one time: `const char *const c;`.
+  You can also of course have both flavours of const-ness at one time: `const char *const c;`.
 
 [C gibberish ↔ English](https://cdecl.org/)
