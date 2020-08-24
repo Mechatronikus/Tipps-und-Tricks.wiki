@@ -1,10 +1,10 @@
-String mit mehreren komma-getrennten Werten trennen und Leerzeichen entfernen:
+* String mit mehreren komma-getrennten Werten trennen und Leerzeichen entfernen:
 
 ```Python
 items = [i.strip() for i in line.split(",")]
 ```
 
-Liste mit Integern als Hex-Zahlen ausgeben:
+* Liste mit Integern als Hex-Zahlen ausgeben:
 ```Python
 def print_hex(liste):
     out = ""
@@ -13,6 +13,6 @@ def print_hex(liste):
     print(out)
 ```
 
-[Logging](https://docs.python.org/3/howto/logging-cookbook.html)
+* [Logging](https://docs.python.org/3/howto/logging-cookbook.html)
 
-[Switch-Case in Python](https://entwickler.de/online/python/switch-case-statement-python-tutorial-579894245.html)
+* [Switch-Case in Python](https://entwickler.de/online/python/switch-case-statement-python-tutorial-579894245.html)
