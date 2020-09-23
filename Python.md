@@ -16,3 +16,7 @@ def print_hex(liste):
 * [Logging](https://docs.python.org/3/howto/logging-cookbook.html)
 
 * [Switch-Case in Python](https://entwickler.de/online/python/switch-case-statement-python-tutorial-579894245.html)
+
+* [Complex text formatting in Matplotlib using LaTeX](http://www.futurile.net/2016/03/13/complex-text-formatting-in-matplotlib-using-latex/)
+
+* [ImportError: DLL load failed: The specified procedure could not be found.](https://github.com/spyder-ide/spyder/issues/10241)
