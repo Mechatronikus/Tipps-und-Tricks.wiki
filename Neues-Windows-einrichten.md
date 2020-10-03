@@ -35,6 +35,8 @@ Kontext Menü anpassen:
 2. Darin String `icon` mit Wert `"C:\\Program Files\\....exe"` anlegen.
 2. Darunter Key `command` anlegen mit String `(Standard)` mit Wert `"C:\\Program Files\\....exe" "%1"`
 
+[Taskbar item width](https://github.com/Mechatronikus/Tipps-und-Tricks/blob/master/taskbar-item-width.reg)
+
 [Realtek Audio Treiber](https://www.techpowerup.com/forums/threads/realtek-audio-console-cant-connect-to-rpc-service.254937/post-4258516):
 1. Mit [DDU](https://www.wagnardsoft.com/) alten Treiber deinstallieren.
 2. [Generic-UAD-Driver](https://github.com/pal1000/Realtek-UAD-generic/releases) installieren.
