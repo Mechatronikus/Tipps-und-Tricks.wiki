@@ -36,5 +36,8 @@ Kontext Menü anpassen:
 2. Darunter Key `command` anlegen mit String `(Standard)` mit Wert `"C:\\Program Files\\....exe" "%1"`
 
 [Realtek Audio Treiber](https://www.techpowerup.com/forums/threads/realtek-audio-console-cant-connect-to-rpc-service.254937/post-4258516):
-1. Mit [DDU](https://www.wagnardsoft.com/) alten Treiber deinstallieren
-2. [Generic-UAD-Driver](https://github.com/pal1000/Realtek-UAD-generic/releases) installieren
+1. Mit [DDU](https://www.wagnardsoft.com/) alten Treiber deinstallieren.
+2. [Generic-UAD-Driver](https://github.com/pal1000/Realtek-UAD-generic/releases) installieren.
+3. Sicherstellen, dass RPC Dienst aktiviert ist.
+4. Sicherstellen, dass Audio-Treiber-Dienst im Autostart aktiviert ist.
+5. Realtek Audio Console sollte jetzt funktionieren.
