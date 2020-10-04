@@ -43,3 +43,6 @@ Kontext Menü anpassen:
 3. Sicherstellen, dass RPC Dienst aktiviert ist.
 4. Sicherstellen, dass Audio-Treiber-Dienst im Autostart aktiviert ist.
 5. Realtek Audio Console sollte jetzt funktionieren.
+
+[FrSky Taranis in Win 10](https://www.youtube.com/watch?v=SDnRSL3rDwM)
+Geräte-Manager -> libusb devices -> better usb hs (oder so ähnlich) -> Eigenschaften -> Vorheriger Treiber
