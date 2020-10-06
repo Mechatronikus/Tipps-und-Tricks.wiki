@@ -1,9 +1,3 @@
-Treiber:
-* [Mainboard Asus Z97 Pro-Gamer](https://www.asus.com/de/Motherboards/Z97PRO_GAMER/HelpDesk_Download/)
-* [Grafikkarte Zotac GTX1080](https://www.nvidia.de/Download/index.aspx?lang=de)
-* [Wacom PTK-640](https://www.wacom.com/de-de/support/product-support/drivers)
-* [Scarlett 2i2 2nd Gen](https://customer.focusrite.com/en/support/downloads?brand=Focusrite&product_by_type=551&download_type=all)
-
 Scripts:
 * [Win10-Initial-Setup-Script](https://github.com/Disassembler0/Win10-Initial-Setup-Script)
 * [Windows 10 Debloater](https://github.com/Sycnex/Windows10Debloater)
