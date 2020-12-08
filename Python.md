@@ -20,3 +20,5 @@ def print_hex(liste):
 * [Complex text formatting in Matplotlib using LaTeX](http://www.futurile.net/2016/03/13/complex-text-formatting-in-matplotlib-using-latex/)
 
 * [ImportError: DLL load failed: The specified procedure could not be found.](https://github.com/spyder-ide/spyder/issues/10241)
+
+* [Python to EXE](https://datatofish.com/executable-pyinstaller/)
