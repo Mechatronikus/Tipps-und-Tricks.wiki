@@ -29,6 +29,8 @@ Kontext Menü anpassen:
 2. Darin String `icon` mit Wert `"C:\\Program Files\\....exe"` anlegen.
 2. Darunter Key `command` anlegen mit String `(Standard)` mit Wert `"C:\\Program Files\\....exe" "%1"`
 
+[Open cmd in right-click-menu](https://www.windowscentral.com/add-open-command-window-here-back-context-menu-windows-10)
+
 [Taskbar item width](https://github.com/Mechatronikus/Tipps-und-Tricks/blob/master/taskbar-item-width.reg)
 
 [Realtek Audio Treiber](https://www.techpowerup.com/forums/threads/realtek-audio-console-cant-connect-to-rpc-service.254937/post-4258516):
