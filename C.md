@@ -34,7 +34,7 @@ const char string2[] PROGMEM =  "Text String 2 abc";
 const char* const stringListA[] PROGMEM = {string1, string2};
 
 // Pointer auf diese Liste
-char ** pStringList;
+const char* const * pStringList;
 pStringList = stringListA;
 
 // Strings aus dem Progmem lesen und in Buffer kopieren
