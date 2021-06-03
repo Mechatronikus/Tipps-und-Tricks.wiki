@@ -22,3 +22,12 @@ def print_hex(liste):
 * [ImportError: DLL load failed: The specified procedure could not be found.](https://github.com/spyder-ide/spyder/issues/10241)
 
 * [Python to EXE](https://datatofish.com/executable-pyinstaller/)
+
+* [Remove printed characters](https://stackoverflow.com/a/5291396)
+```Python
+import time
+
+for i in range(0, 101):
+    print("\r", "{:3d}%".format(i), end="")
+    time.sleep(0.1)
+```
