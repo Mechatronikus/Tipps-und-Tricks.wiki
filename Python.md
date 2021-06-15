@@ -31,3 +31,5 @@ for i in range(0, 101):
     print("\r", "{:3d}%".format(i), end="")
     time.sleep(0.1)
 ```
+
+* [Install packages in a certain venv](https://stackoverflow.com/a/43729857)
