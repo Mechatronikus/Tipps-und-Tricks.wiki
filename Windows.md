@@ -11,3 +11,4 @@
   In der VM: Datenträgerbereinigung, Defragmentieren, `sdelete.exe c: -z` und runterfahren
 
   Im Host: `VBoxManage.exe modifymedium --compact c:\path\to\thedisk.vdi`
+* [Anmeldeinformationen zurücksetzen](https://stackoverflow.com/a/39608906)
