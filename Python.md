@@ -33,4 +33,4 @@ for i in range(0, 101):
 ```
 
 * [Install packages in a certain venv](https://stackoverflow.com/a/43729857)
-* [Install packages from Jupyter notebook] (http://jakevdp.github.io/blog/2017/12/05/installing-python-packages-from-jupyter/index.html)
+* [Install packages from Jupyter notebook](http://jakevdp.github.io/blog/2017/12/05/installing-python-packages-from-jupyter/index.html)
