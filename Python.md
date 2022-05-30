@@ -36,3 +36,12 @@ for i in range(0, 101):
 
 * [Install packages in a certain venv](https://stackoverflow.com/a/43729857)
 * [Install packages from Jupyter notebook](http://jakevdp.github.io/blog/2017/12/05/installing-python-packages-from-jupyter/index.html)
+* Get the revision of a git repo and check if it is dirty:
+```Python
+from git import Repo  # Install with: pip install GitPython
+import os
+
+repo = Repo(os.getcwd())
+print(repo.head.commit.hexsha)
+print(repo.is_dirty())
+```
