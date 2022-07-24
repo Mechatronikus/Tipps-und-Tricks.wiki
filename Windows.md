@@ -13,3 +13,4 @@
   Im Host: `VBoxManage.exe modifymedium --compact c:\path\to\thedisk.vdi`
 * [Anmeldeinformationen zurücksetzen](https://stackoverflow.com/a/39608906)
 * [List of Commands to Open Control Panel Items in Windows 10](https://www.tenforums.com/tutorials/86339-list-commands-open-control-panel-items-windows-10-a.html)
+* [Move VM guest from one ESXi host to another](https://diychris.com/index.php/2021/02/27/move-vm-guest-from-one-esxi-host-to-another-esxi-host/)
