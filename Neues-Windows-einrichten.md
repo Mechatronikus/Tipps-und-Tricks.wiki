@@ -6,6 +6,7 @@ Essentials:
 * [7-Zip](https://www.7-zip.org/)
 * [Notepad++](https://notepad-plus-plus.org/downloads/)
 * [VLC](https://www.videolan.org/vlc/)
+* [Fan Control](https://getfancontrol.com/)
 * [HiDrive](https://my.hidrive.com/#login)
 * [Bvckup2](https://bvckup2.com/)
 * [Adobe Reader](https://get.adobe.com/de/reader/)
