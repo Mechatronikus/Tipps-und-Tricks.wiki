@@ -17,7 +17,7 @@ Essentials:
 * [Python](https://www.python.org/downloads/)
 * [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
 * [WinSCP](https://winscp.net/eng/download.php)
-* [Tortoise SVN](https://tortoisesvn.net/downloads.de.html)
+* [Tortoise Git](https://tortoisegit.org/download/)
 * [Steam](https://store.steampowered.com/about/)
 * [Spotify](https://www.spotify.com/de/download/windows/)
 * [Scanner](http://www.steffengerlach.de/freeware/)
