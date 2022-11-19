@@ -4,6 +4,7 @@ Scripts:
 
 Essentials:
 * [7-Zip](https://www.7-zip.org/)
+* [EarTrumpet](https://apps.microsoft.com/store/detail/eartrumpet/9NBLGGH516XP)
 * [Notepad++](https://notepad-plus-plus.org/downloads/)
 * [VLC](https://www.videolan.org/vlc/)
 * [Fan Control](https://getfancontrol.com/)
@@ -16,8 +17,11 @@ Essentials:
 * [MediaInfo](https://mediaarea.net/de/MediaInfo)
 * [Media Info Lite](http://www.codecguide.com/download_other.htm)
 * [Python](https://www.python.org/downloads/)
+* [PyCharm](https://www.jetbrains.com/pycharm/download/#section=windows)
+* [LibreOffice](https://de.libreoffice.org/download/download/)
 * [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
 * [WinSCP](https://winscp.net/eng/download.php)
+* [Git-SCM](https://git-scm.com/downloads)
 * [Tortoise Git](https://tortoisegit.org/download/)
 * [Agent Ransack](https://www.mythicsoft.com/agentransack/)
 * [Steam](https://store.steampowered.com/about/)
