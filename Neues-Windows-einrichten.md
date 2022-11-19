@@ -19,6 +19,7 @@ Essentials:
 * [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
 * [WinSCP](https://winscp.net/eng/download.php)
 * [Tortoise Git](https://tortoisegit.org/download/)
+* [Agent Ransack](https://www.mythicsoft.com/agentransack/)
 * [Steam](https://store.steampowered.com/about/)
 * [Spotify](https://www.spotify.com/de/download/windows/)
 * [Scanner](http://www.steffengerlach.de/freeware/)
