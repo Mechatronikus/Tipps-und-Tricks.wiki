@@ -28,6 +28,9 @@ Essentials:
 * [Spotify](https://www.spotify.com/de/download/windows/)
 * [Scanner](http://www.steffengerlach.de/freeware/)
 
+Winget:
+```winget install --id=7zip.7zip -e && winget install --id=Mozilla.Firefox -e  && winget install --id=File-New-Project.EarTrumpet -e  && winget install --id=Notepad++.Notepad++ -e  && winget install --id=VideoLAN.VLC -e  && winget install --id=IrfanSkiljan.IrfanView -e  && winget install --id=IrfanSkiljan.IrfanView.PlugIns -e  && winget install --id=flux.flux -e  && winget install --id=mgth.LittleBigMouse -e  && winget install --id=MediaArea.MediaInfo.GUI -e  && winget install --id=TheDocumentFoundation.LibreOffice -e  && winget install --id=PuTTY.PuTTY -e  && winget install --id=WinSCP.WinSCP -e  && winget install --id=Git.Git -e  && winget install --id=TortoiseGit.TortoiseGit -e  && winget install --id=Mythicsoft.AgentRansack -e  && winget install --id=Valve.Steam -e  && winget install --id=Spotify.Spotify -v "1.2.24.756.g7a7fc7f0" -e  && winget install --id=Cyanfish.NAPS2 -e  && winget install --id=VSCodium.VSCodium -e ```
+
 Quicklaunch Bar: `%USERPROFILE%\AppData\Roaming\Microsoft\Internet Explorer\Quick Launch`
 
 Kontext Menü anpassen:
