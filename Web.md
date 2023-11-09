@@ -3,3 +3,4 @@
 * [Adobe Farbverläufe](https://color.adobe.com/de/create)
 * [Git Flight Rules](https://github.com/k88hudson/git-flight-rules)
 * [CSS Tips](https://markodenic.com/css-tips/)
+* [HMAC hash generator](https://cryptii.com/pipes/hmac)
